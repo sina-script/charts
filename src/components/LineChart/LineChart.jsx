@@ -10,7 +10,7 @@ import {
 
 import styles from "./LineChart.module.css"
 
-function LineChartHnadler() {
+function lineChartHnadler() {
 const data = [
   { subject: "Learning", Django: 14, Laravel: 16 },
   { subject: "Built-in Features", Django: 18, Laravel: 16 },
@@ -48,4 +48,4 @@ const data = [
   );
 }
 
-export default LineChartHnadler;
+export default lineChartHnadler;
