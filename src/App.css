@@ -1,9 +1,12 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
 body{
     padding: 0px;
     margin: 0px;
 }
 .wrapper{
-    height: 300px;
-    width: 100%;
-    background-color: chocolate;
+    padding: 50px;
+    background-color: rgb(64, 57, 51);
 }

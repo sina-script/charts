@@ -9,7 +9,7 @@ function Header() {
             <div className={styles.orbit}>
               <div className={styles.electron}></div>
             </div>
-            <span className={styles.logoText}>SINA</span>
+            <span className={styles.logoText}>Delvin Nexus </span>
           </div>
 
           <nav className={styles.nav}>
